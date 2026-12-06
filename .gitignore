@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+# Virtual environments
+venv/
+.venv/
+env/
+# Local database created on first run
+*.db
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+# Generated output
+reports/*
+!reports/.gitkeep

@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Power System Analysis Suite"
+type: software
+authors:
+  - family-names: Uzir
+    given-names: Baibhav B.
+  - family-names: Joshi
+    given-names: Sarthak S.
+  - family-names: Auddy
+    given-names: Jeetesh
+date-released: 2026-10-01
+license: MIT
+repository-code: "https://github.com/Jeetesh2006/power-system-analysis-suite"
