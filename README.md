@@ -20,7 +20,6 @@ small-scale study rather than replacing industrial software.
 | Storage | SQLite: save / load / duplicate / delete cases, analysis history |
 | Interface | PyQt6 with eight screens and embedded Matplotlib plots |
 
-Add screenshots to docs/screenshots/ and uncomment:
 ![Dashboard](docs/screenshots/dashboard.png)
 ![Load flow](docs/screenshots/load_flow.png)
 
